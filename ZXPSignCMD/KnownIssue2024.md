@@ -61,13 +61,13 @@ When plugins were installed via ExManCmd, ZXPSignLib's signature verification pr
 
 ### Q. Which versions of Creative Cloud apps are affected?
 
-A. We're not completely sure, but we have seen this more often with the 2025 versions of application, and with new or recently updated plugins. Please help us report this issue by letting us know [in the this forum thread](https://community.adobe.com/t5/exchange-bugs/cross-platform-zxp-signing-compatibility-known-issue-and-workaround-2024/idi-p/14961412).
+A. We're not completely sure, but we have seen this more often with the 2025 versions of application, and with new or recently updated plugins. Please help us report this issue by letting us know [in the this forum thread](https://community.adobe.com/announcements-626/cross-platform-zxp-signing-compatibility-known-issue-and-workaround-2024-1211971).
 
 ### Q. Does this happen with plugins installed via the Adobe Exchange Marketplace?
 
-A. This seems less common, but if you're facing this issue, please [help us report this issue by letting us know in the this forum thread](https://community.adobe.com/t5/exchange-bugs/cross-platform-zxp-signing-compatibility-known-issue-and-workaround-2024/idi-p/14961412).
+A. This seems less common, but if you're facing this issue, please [help us report this issue by letting us know in the this forum thread](https://community.adobe.com/announcements-626/cross-platform-zxp-signing-compatibility-known-issue-and-workaround-2024-1211971).
 
 ### Q. Is a fix on the way?
 
-A. The team that owns UPIA is working on a fix. Typically UPIA changes are rolled out with the Creative Cloud desktop app, which at the time of this writing is 6.4. The update may be available with 6.5, or sooner. Watch this document for updates or [follow the forum thread](https://community.adobe.com/t5/exchange-bugs/cross-platform-zxp-signing-compatibility-known-issue-and-workaround-2024/idi-p/14961412).
+A. The team that owns UPIA is working on a fix. Typically UPIA changes are rolled out with the Creative Cloud desktop app, which at the time of this writing is 6.4. The update may be available with 6.5, or sooner. Watch this document for updates or [follow the forum thread](https://community.adobe.com/announcements-626/cross-platform-zxp-signing-compatibility-known-issue-and-workaround-2024-1211971).
 
